@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package mygrpcwsapp;
+
+option go_package = "my-grpc-ws-app/proto;mygrpcwsapp";
+service MyService {
+    rpc GetMessage (MessageRequest) returns (MessageResponse);
+}
+
+message MessageRequest {
+    string name = 1;
+}
+
+message MessageResponse {
+    string message = 1;
+}
