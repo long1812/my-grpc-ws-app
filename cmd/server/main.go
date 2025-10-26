@@ -5,9 +5,9 @@ import (
     "net"
     "net/http"
 
-    "google.golang.org/grpc"
-    "my-grpc-ws-app/internal/grpc"
-    "my-grpc-ws-app/internal/ws"
+    "github.com/long1812/my-grpc-ws-app/proto"
+    "github.com/long1812/my-grpc-ws-app/internal/grpc"
+    "github.com/long1812/my-grpc-ws-app/internal/ws"
 )
 
 func main() {

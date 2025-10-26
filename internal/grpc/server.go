@@ -5,7 +5,7 @@ import (
 	"log"
 	"net"
 
-	pb "github.com/longit/my-grpc-ws-app/proto" // Import the generated protobuf package
+	pb "github.com/long1812/my-grpc-ws-app/proto" // Import the generated protobuf package
 	"google.golang.org/grpc"
 )
 

@@ -1,5 +1,5 @@
-module my-grpc-ws-app
-
+module github.com/long1812/my-grpc-ws-app
+replace github.com/long1812/my-grpc-ws-app => ./
 go 1.18
 
 require (
